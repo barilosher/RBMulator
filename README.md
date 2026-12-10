@@ -3,7 +3,7 @@
 - Just to clarify, I use AI. I know some things about this code, but not all. This code is NOT MINE, and I'm familiar with everything the AI ruins... but... io wanted to lay down a basic foundation so that someone who's bored can have some fun with it xd
 ##  FIRST STEP: LANGUAGE
 - Most of the code is already in Spanish; just translate whatever you don't understand. In any case, I'll explain in simple terms what to do at each step.
-# YOU NEED PHYTON 3!
+# YOU NEED PYTHON 3!
 ##  SECOND STEP: PREPARE THE ENVIRONMENT
 - I recommend creating your own folder to organize all of this. In that folder, you'll extract everything from the ZIP file you downloaded from the releases page.
 Now, go to the directory where you want to set up your game, and you'll need to copy the “PS1VMRBM” file into the replicatedstorage folder. I use Linux, so I prefer to do this one file at a time, but if you're on Windows (the environment for which it was created), you can upload everything at once if you want. It should look something like this:
