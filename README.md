@@ -10,6 +10,7 @@ Now, go to the directory where you want to set up your game, and you'll need to 
 ![img1](https://media.discordapp.net/attachments/1330980084755988620/1580384792338366537/image.png?ex=6b1b4788&is=6b19f608&hm=e1ee53af8c39a296e529079b4e2687bc830fbd8333f2cae7212a44d456372995&format=webp&quality=lossless&width=256&height=244)
 
 - After that, you'll need to do the same with the second file, but in StarterPlayerScripts. It should look something like this:
+
 ![img2](https://media.discordapp.net/attachments/1330980084755988620/1580384792636166297/image.png?ex=6b1b4788&is=6b19f608&hm=153bea65081c004edaa2cb1f31ed7e4f75d07925f8daba34eaa8b7760f79274f&format=webp&quality=lossless&width=192&height=96)
 
 - Ok! We have the bases, now, How i import my game?
