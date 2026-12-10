@@ -41,5 +41,5 @@ Linux (Terminal on your folder):
 - And, if you followed the steps correctly (AND YOU PROBABLY CHANGED A LOT OF WHAT I EXPLAINED AND DID), you'll be able to run a PS1 game on Roblo with UNBELIEVABLY POOR performance!
 Seriously though, feel free to change whatever you want in this. Add things, modify it; I don't care. Every last detail it's yours (I hope you don't hate it XD) :D
 
-Follow me on x to more... advances?: https://x.com/barilosher_bl
-If this goes anywhere, I'll probably make a video explaining how to download everything (in Spanish and English): https://www.youtube.com/@Barilosher
+- Follow me on x to more... advances?: https://x.com/barilosher_bl
+- If this goes anywhere, I'll probably make a video explaining how to download everything (in Spanish and English): https://www.youtube.com/@Barilosher
