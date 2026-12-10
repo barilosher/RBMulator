@@ -1,5 +1,6 @@
 # RBMulator
 - Here, you can find the instructions to build your own copy of a PS1 game on Roblox Studio.
+- Just to clarify, I use AI. I know some things about this code, but not all. This code is NOT MINE, and I'm familiar with everything the AI ruins... but... io wanted to lay down a basic foundation so that someone who's bored can have some fun with it xd
 ##  FIRST STEP: LANGUAGE
 - Most of the code is already in Spanish; just translate whatever you don't understand. In any case, I'll explain in simple terms what to do at each step.
 # YOU NEED PHYTON 3!
